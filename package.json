@@ -1,0 +1,16 @@
+{
+  "name": "writing-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:client": "pnpm --filter client dev",
+    "dev:backend": "pnpm --filter backend dev",
+    "build:client": "pnpm --filter client build",
+    "deploy": "pnpm run build:client && pnpm run deploy:backend && pnpm run deploy:client",
+    "deploy:backend": "cd backend && npx wrangler deploy",
+    "deploy:client": "npx wrangler pages deploy client/dist"
+  },
+  "devDependencies": {
+    "wrangler": "^3.22.0"
+  }
+}

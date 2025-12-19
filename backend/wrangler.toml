@@ -1,0 +1,9 @@
+name = "writing-app-backend"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[env]
+[[d1_databases]]
+binding = "DB"
+database_name = "writing-app-db"
+database_id = "13b578f2-b171-4ed2-922d-352860b37cf9"
